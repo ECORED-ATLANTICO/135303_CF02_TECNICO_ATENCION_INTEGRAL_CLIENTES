@@ -9,7 +9,7 @@
     
     .row.justify-content-center.mb-4.mb-lg-5
       .col-xl-10
-        p.mb-0 De acuerdo con el Instituto Nacional de Ciberseguridad de España, muchas empresas aún cuentan con métodos tradicionales que son poco efectivos para atender al clientes; ellas continúan utilizando el teléfono e incluso personalmente, mientras que las nuevas generaciones cada día utilizan más las nuevas tecnologías.
+        p.mb-0 De acuerdo con el Instituto Nacional de Ciberseguridad de España, muchas empresas aún cuentan con métodos tradicionales que son poco efectivos para atender a los clientes; ellas continúan utilizando el teléfono e incluso personalmente, mientras que las nuevas generaciones cada día utilizan más las nuevas tecnologías.
     .row.justify-content-center.mb-4.mb-lg-5
       .col-xl-10
         .bloque-texto-g.bloque-texto-g--inverso.color-primario.p-3.p-sm-4.p-md-5
@@ -25,17 +25,17 @@
       .col-md-6.col-lg-3
         .tarjeta-container.mb-4.custom-mh
           .position-relative.bg-secundario-medio.p-3.rounded-4.tarjeta-label.custom-mh.ms-4.d-flex.align-items-center
-            img.tarjeta-label__icon.position-absolute.img-85(src='@/assets/curso/tema1/2.svg' alt='AvatarTop')
+            img.tarjeta-label__icon.position-absolute.img-85(src='@/assets/curso/tema1/2.svg' alt='')
             p.ms-5.mb-0 La rapidez.
       .col-md-6.col-xl-4
         .tarjeta-container.mb-4.custom-mh
           .position-relative.bg-secundario-medio.p-3.rounded-4.tarjeta-label.custom-mh.ms-4.d-flex.align-items-center
-            img.tarjeta-label__icon.position-absolute.img-85(src='@/assets/curso/tema1/3.svg' alt='AvatarTop')
+            img.tarjeta-label__icon.position-absolute.img-85(src='@/assets/curso/tema1/3.svg' alt='')
             p.ms-5.mb-0 Independizar las comunicaciones del canal.
       .col-md-6.col-xl-4
         .tarjeta-container.mb-4.custom-mh
           .position-relative.bg-secundario-medio.p-3.rounded-4.tarjeta-label.custom-mh.ms-4.d-flex.align-items-center
-            img.tarjeta-label__icon.position-absolute.img-85(src='@/assets/curso/tema1/4.svg' alt='AvatarTop')
+            img.tarjeta-label__icon.position-absolute.img-85(src='@/assets/curso/tema1/4.svg' alt='')
             p.ms-5.mb-0 Identificar el tipo de comunicación del cliente.
 
     p.mb-4.mb-lg-5 Para ampliar la información sobre cada una de estas características, consulte el recurso educativo asociado a la comunicación del servicio al cliente.
@@ -50,12 +50,12 @@
     Separador
     
     .row.justify-content-center
-      .col-xl-10
+      .col-xl-12
         #t_1_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
           h2 1.1 Tipos
     .row.justify-content-center.mb-4.mb-lg-5
       .col-xl-10
-        p Los canales de atención al cliente son los medios que ponen las empresas a disposición de los clientes para comunicarse con ellos, en estos canales el cliente puede solicitar soporte técnico, reclamaciones, etc.
+        p Los canales de atención al cliente son los medios que ponen las empresas a disposición de los clientes para comunicarse con ellos; en estos canales el cliente puede solicitar soporte técnico, reclamaciones, etc.
         p.mb-0 Los tipos de canales de atención al cliente utilizados por las empresas en la actualidad son:
 
     .fullwidth-bg.fullwidth-bg--1
@@ -63,31 +63,31 @@
       .tarjeta.bg-slider-f.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-120(src='@/assets/curso/tema1/5.svg' alt='AvatarTop')
+            img.img-120(src='@/assets/curso/tema1/5.svg' alt='')
         h5.text-center Redes sociales
         p.text-center Página web o aplicación en la que los internautas intercambian información personal y contenidos multimedia de modo que crean una comunidad de amigos virtual e interactiva.
       .tarjeta.bg-slider-f.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-120(src='@/assets/curso/tema1/6.svg' alt='AvatarTop')
+            img.img-120(src='@/assets/curso/tema1/6.svg' alt='')
         h5.text-center WhatsApp
         p.text-center Aplicación que permite enviar y recibir mensajes instantáneos a través de un teléfono móvil (celular).
       .tarjeta.bg-slider-f.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-120(src='@/assets/curso/tema1/7.svg' alt='AvatarTop')
+            img.img-120(src='@/assets/curso/tema1/7.svg' alt='')
         h5.text-center #[em Livechat] y #[em chatbot]
-        p.text-center Comunicación en tiempo real; los usuarios escriben mensajes en su teclado, y el texto aparece automáticamente y al instante en el monitor de todos los participantes.
+        p.text-center Comunicación en tiempo real: los usuarios escriben mensajes en su teclado, y el texto aparece automáticamente y al instante en el monitor de todos los participantes.
       .tarjeta.bg-slider-f.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-120(src='@/assets/curso/tema1/8.svg' alt='AvatarTop')
+            img.img-120(src='@/assets/curso/tema1/8.svg' alt='')
         h5.text-center Móvil
         p.text-center Dispositivo inalámbrico electrónico que permite tener acceso a la red de telefonía celular o móvil.
       .tarjeta.bg-slider-f.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-120(src='@/assets/curso/tema1/9.svg' alt='AvatarTop')
+            img.img-120(src='@/assets/curso/tema1/9.svg' alt='')
         h5.text-center #[em E-mail]
         p.text-center Sistema que permite el intercambio de mensajes entre distintas computadoras interconectadas a través de una red.
 
@@ -104,9 +104,10 @@
         iframe(width="560" height="315" src="https://www.youtube.com/embed/dDR-_jNxToE" title="Canales utilizados por los clientes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
 
     Separador
-
-    #t_1_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
-      h2 1.2 Características
+    .row.justify-content-center
+      .col-xl-12
+        #t_1_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
+          h2 1.2 Características
 
     p.mb-6 Los recursos tecnológicos para atender al cliente cuentan con características tales como control y seguimiento, y permiten reclamaciones telefónicamente, por página web, correo electrónico o cualquier otro medio que utilice la empresa. Las características más importantes de los recursos tecnológicos son las siguientes:
 
@@ -117,7 +118,7 @@
           .row.z-2.justify-content-center.align-items-center
             .col-lg-5
               h4.mb-4 Avance tecnológico
-              p.mb-4.mb-lg-0 La tecnología es parte de nuestras vidas; facilita la comunicación interpersonal sin importar donde esté. La llegada de últimas tecnologías para la conectividad, como 5G, o la inteligencia artificial hace que cada vez se pueda contar con avances tecnológicos. Las TIC están presentes en todos los ámbitos de la sociedad. El ser humano no se detiene en la búsqueda de avances tecnológicos.
+              p.mb-4.mb-lg-0 La tecnología es parte de nuestras vidas; facilita la comunicación interpersonal sin importar dónde esté. La llegada de últimas tecnologías para la conectividad, como 5G, o la inteligencia artificial hace que cada vez se pueda contar con avances tecnológicos. Las TIC están presentes en todos los ámbitos de la sociedad. El ser humano no se detiene en la búsqueda de avances tecnológicos.
             .col-lg-6
               figure
                 img(src='@/assets/curso/tema1/10.png', alt='')
@@ -137,8 +138,8 @@
                 img(src='@/assets/curso/tema1/12.png', alt='')
           .row.z-2.justify-content-center.align-items-center
             .col-lg-5
-              h4.mb-4 Dar y conocer las oportunidades
-              p El acceso a la tecnología les permite a las empresas adaptarse al mercado actual, así como a subsistir en un mercado cada vez más competitivo. Estos son algunos beneficios que las empresas obtienen de la tecnología:
+              h4.mb-4 Dar a conocer las oportunidades
+              p El acceso a la tecnología les permite a las empresas adaptarse al mercado actual, así como subsistir en un mercado cada vez más competitivo. Estos son algunos beneficios que las empresas obtienen de la tecnología:
               ul.lista-ul
                 li.d-flex
                   i.fas.fa-check-circle.text-primario
@@ -163,7 +164,7 @@
     
     Separador
     .row.justify-content-center
-      .col-xl-10
+      .col-xl-12
         #t_1_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
           h2 1.3 Manejo
 
@@ -181,7 +182,7 @@
                 figure.justify-center
                   img.img-140(src='@/assets/curso/tema1/14.svg', alt='')
               .col-12.col-lg-9
-                p.mb-0 Cada cliente es único. Debe atenderlos de forma personalizada. Es importante conocer su perfil. Percibir muy bien lo que su cliente busca para que le ofrezca productos y servicios con excelente atención. Mantener actualizados sus datos, esto ayudará a entender las necesidades de los clientes.
+                p.mb-0 Cada cliente es único. Debe atenderlos de forma personalizada. Es importante conocer su perfil. Percibir muy bien lo que su cliente busca para que le ofrezca productos y servicios con excelente atención. Mantener actualizados sus datos; esto ayudará a entender las necesidades de los clientes.
           .tarjeta.bg-primario-claro.p-4(titulo="Establecer lazos con el cliente")
             .row.align-items-center.p-4
               .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
@@ -195,7 +196,7 @@
                 figure.justify-center
                   img.img-140(src='@/assets/curso/tema1/16.svg', alt='')
               .col-12.col-lg-9    
-                p.mb-0 En la actualidad, las empresas deben llamar la atención del cliente, ya no es el cliente el que debe llamar la atención de la empresa. Los clientes usan la tecnología a través de los diferentes dispositivos que existen para conocer los productos y servicios que ofrece el mercado.
+                p.mb-0 En la actualidad, las empresas deben llamar la atención del cliente; ya no es el cliente el que debe llamar la atención de la empresa. Los clientes usan la tecnología a través de los diferentes dispositivos que existen para conocer los productos y servicios que ofrece el mercado.
 
 </template>
 

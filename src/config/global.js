@@ -179,12 +179,12 @@ export default {
     {
       termino: 'Canal de comunicación',
       significado:
-        'medio físico a través del cual se puede comunicar, sirve para el intercambio de información entre el emisor y el receptor ya sea oral, escrito, lenguaje de señas, etc.',
+        'medio físico a través del cual se puede comunicar; sirve para el intercambio de información entre el emisor y el receptor, ya sea oral, escrito, lenguaje de señas, etc.',
     },
     {
       termino: 'Comunicación',
       significado:
-        'acción consciente de intercambio entre dos o más personas para recibir o trasmitir información.',
+        'acción consciente de intercambio entre dos o más personas para recibir o transmitir información.',
     },
     {
       termino: 'Etiqueta',
@@ -194,7 +194,7 @@ export default {
     {
       termino: 'Jerarquización',
       significado:
-        'estructura que establece orden, refiere ordenar algo según la jerarquía de niveles, grados, importancia, etc.',
+        'estructura que establece orden; refiere ordenar algo según la jerarquía de niveles, grados, importancia, etc.',
     },
     {
       termino: 'Normatividad',
@@ -204,7 +204,7 @@ export default {
     {
       termino: 'Portafolio de productos y servicios',
       significado:
-        'recopilación de productos y servicios ofrecidos por las empresas, es una herramienta fundamental para las ventas.',
+        'recopilación de productos y servicios ofrecidos por las empresas; es una herramienta fundamental para las ventas.',
     },
     {
       termino: 'Protocolo',
@@ -214,12 +214,12 @@ export default {
     {
       termino: 'Recursos tecnológicos',
       significado:
-        'medio que se vale de la tecnología para cumplir el propósito para el cual se hizo, puede ser una computadora, un teléfono móvil, una máquina, etc.',
+        'medio que se vale de la tecnología para cumplir el propósito para el cual se hizo; puede ser una computadora, un teléfono móvil, una máquina, etc.',
     },
     {
       termino: 'Relaciones interpersonales',
       significado:
-        'interacción entre dos o más personas, se trata de relaciones sociales donde se dan sentimientos, emociones como por ejemplo el amor, los gustos, los intereses, etc.',
+        'interacción entre dos o más personas; se trata de relaciones sociales donde se dan sentimientos, emociones, como por ejemplo, el amor, los gustos, los intereses, etc.',
     },
   ],
   referencias: [
@@ -327,28 +327,28 @@ export default {
           nombre: 'Rafael Neftalí Lizcano Reyes',
           cargo: 'Asesor metodológico y pedagógico',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Esperanza Cardona Grisales',
           cargo: 'Experta temática',
-          centro: 'Centro de Comercio y Servicios Regional - Cauca',
+          centro: 'Centro de Comercio y Servicios - Regional Cauca',
         },
         {
           nombre: 'Alex García',
           cargo: 'Diseñador instruccional',
           centro:
-            'Centro de la Industria, la Empresa y los Servicios Regional - Norte de Santander',
+            'Centro de la Industria, la Empresa y los Servicios - Regional Norte de Santander',
         },
         {
           nombre: 'Alix Cecilia Chinchilla Rueda',
           cargo: 'Asesora metodológica',
-          centro: 'Centro de Diseño y Metrología Regional - Distrito Capital',
+          centro: 'Centro de Diseño y Metrología - Regional Distrito Capital',
         },
         {
           nombre: 'José Gabriel Ortiz Abella',
           cargo: 'Corrector de estilo',
-          centro: 'Centro de Diseño y Metrología Regional - Distrito Capital',
+          centro: 'Centro de Diseño y Metrología - Regional Distrito Capital',
         },
       ],
     },
@@ -358,22 +358,22 @@ export default {
         {
           nombre: 'Carmen Alicia Martínez Torres ',
           cargo: 'Diseñadora web',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Fabio Fonseca Arguelles ',
           cargo: 'Desarrollador full stack ',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Nelson Iván Vera Briceño ',
           cargo: 'Animador y productor audiovisual ',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Zuleidy María Ruíz Torres ',
           cargo: 'Producción audiovisual ',
-          centro: 'Centro de Comercio y Servicios -Regional Tolima',
+          centro: 'Centro de Comercio y Servicios - Regional Tolima',
         },
         {
           nombre: 'Wilson Andrés Arenales Cáceres ',
@@ -421,13 +421,13 @@ export default {
           nombre: 'Carlos Andrés Díaz Pinto ',
           cargo: 'Desarrollo Front-end ',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Yuli Marcela Gómez Tarazona ',
           cargo: 'Validación de diseño y contenido ',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
       ],
     },

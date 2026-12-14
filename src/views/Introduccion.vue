@@ -11,9 +11,10 @@
     .row.align-items-center.mb-5
       .d-none.d-lg-block.col-lg-3.col-xl-2
         figure(data-aos="fade-left")
-          img(src="@/assets/curso/intro-icon.svg" alt="icono de acompañamiento")
+          img(src="@/assets/curso/intro-icon.svg" alt="")
       .col-lg-9.col-xl-10
-        p.mb-0 Le damos la bienvenida al componente formativo Protocolos de servicio al cliente, y para comenzar satisfactoriamente este recorrido, lo invitamos a explorar el siguiente recurso educativo:
+        p.mb-2 En el marco del componente formativo Protocolos de servicio al cliente, este recurso audiovisual presenta aspectos fundamentales relacionados con la aplicación de protocolos de atención y servicio, como elementos esenciales para garantizar una interacción adecuada con los clientes. A través de este material, se abordarán aspectos que permiten comprender la importancia de establecer pautas de comunicación, orientar la atención y brindar respuestas pertinentes a las necesidades de los usuarios.
+        p.mb-0 Te invitamos a revisar el siguiente video e identificar los elementos que contribuyen al desarrollo de un servicio al cliente oportuno, organizado y de calidad.
     
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Video 1.
