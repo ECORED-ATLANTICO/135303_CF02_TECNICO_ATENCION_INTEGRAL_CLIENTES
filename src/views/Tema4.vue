@@ -172,7 +172,7 @@
       
     .row.justify-content-center.mb-4.mb-lg-5
       .col-xl-10
-        p.mb-0 En cuanto a los canales, en la actualidad existen muchos para comunicarse con los clientes, esto facilita la atención y servicio que se le debe prestar para que quede satisfecho con la empresa.
+        p.mb-0 En cuanto a los canales; en la actualidad existen muchos para comunicarse con los clientes, esto facilita la atención y el servicio que se le debe prestar para que quede satisfecho con la empresa.
 
     .row.justify-content-center.mb-4.mb-lg-5.align-items-stretch
       .col-lg-5.col-xl-4.mb-4.mb-lg-0
@@ -423,7 +423,7 @@
           .row.z-2.justify-content-center.align-items-center
             .col-lg-5
               h4.mb-4 Gerente de servicio al cliente
-              p.mb-4.mb-lg-0 Son los responsables de supervisar a los equipos de atención al cliente, así como  de la contratación y la capacitación de los nuevos representantes de servicio al cliente, realizan seguimiento del rendimiento y progreso de los mismos, es el encargado de gestionar los conflictos que involucren a clientes y representantes del servicio al cliente.
+              p.mb-4.mb-lg-0 Son los responsables de supervisar a los equipos de atención al cliente, así como de la contratación y la capacitación de los nuevos representantes de servicio al cliente; realizan seguimiento del rendimiento y progreso de los mismos; es el encargado de gestionar los conflictos que involucren a clientes y representantes del servicio al cliente.
             .col-lg-6
               figure
                 img(src='@/assets/curso/tema4/29.png', alt='')
